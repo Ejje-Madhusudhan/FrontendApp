@@ -1,0 +1,19 @@
+.Demo {
+    text-align: right;
+    height: 50vmin
+}
+.Demo-header {
+  background-color: #282c34;
+  color: rgb(151, 18, 18);
+}
+/* .Demo-header1 {
+   position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  color: purple;
+  font-size: 40px;
+  font-weight: bold;
+
+} */
