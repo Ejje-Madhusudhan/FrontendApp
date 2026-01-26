@@ -48,7 +48,7 @@ const navigate = useNavigate();
   const saveData = async () => {
     try {
       await axios.patch(
-        `http://3.7.69.132:8081/api/users/${user.id}`,
+        `http://43.204.234.211:8081/api/users/${user.id}`,
         formData
       );
       alert("Updated Successfully");

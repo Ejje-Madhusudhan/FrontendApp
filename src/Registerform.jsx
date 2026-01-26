@@ -31,7 +31,7 @@ const Registerform = () => {
     e.preventDefault();
 
     try {
-      await axios.post("http://3.7.69.132:8081/api/register",  formData);
+      await axios.post("http://43.204.234.211:8081/api/register",  formData);
       alert("Data Saved Successfully ");
       Navigate("/loginpage"); 
     } catch (error) {

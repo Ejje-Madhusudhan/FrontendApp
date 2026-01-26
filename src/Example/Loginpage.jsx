@@ -32,7 +32,7 @@ const Loginpage = ({ setShowRegister,  setShowLogin,  setShowAccount }) => {
     e.preventDefault();
 
       try {
-      const res = await axios.post("http://3.7.69.132:8081/api/login", Data);
+      const res = await axios.post("http://43.204.234.211:8081/api/login", Data);
       // alert("Login Successful");
       // toast.success("Data saved successfully!");
         setShowRegister(false);
